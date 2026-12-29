@@ -15,7 +15,7 @@ val unlimitedAmmoPatch = patch(
     default = false,
 ) {
     compatibleWith(COMPATIBILITY)
-    dependsOn(gluBackupPatch)
+    dependsOn(gluBackupPatch, disableAmmoRefillPopupPatch)
 
     execute {
         applyByteEdits(DllEdits.PATH, DllEdits.AMMO)

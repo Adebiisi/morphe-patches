@@ -12,7 +12,7 @@ val unlimitedCurrencyPatch = patch(
     default = false,
 ) {
     compatibleWith(COMPATIBILITY)
-    dependsOn(gluBackupPatch)
+    dependsOn(gluBackupPatch, disableAmmoRefillPopupPatch)
 
     execute {
         applyByteEdits(DllEdits.PATH, DllEdits.CURRENCY_BODIES + DllEdits.CURRENCY_RVA)
