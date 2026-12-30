@@ -30,9 +30,8 @@ class NativeEditsTest {
     }
 
     /**
-     * Intro ends, libgwallet.so loads, AccountManager
-     * logs GET_ACCOUNTS missing, GetFieldID `[I.name` (Account.name) runs with
-     * SecurityException pending, Dalvik aborts at deadd00d.
+     * GetFieldID of Account.name with a pending SecurityException aborts Dalvik.
+     * The guards skip those JNI lookups.
      */
     @Test
     fun `gwallet JNI guards skip account name and device id`() {
