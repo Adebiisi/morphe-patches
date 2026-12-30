@@ -86,8 +86,9 @@ internal object PlayHavenApiRequestInitFingerprint : Fingerprint(
 )
 
 /**
- * The APK expansion helper also checks file size. Returning exists() only leaves a
- * leftover OBB with the wrong length in place.
+ * The APK expansion helper also checks file size. Returning exists() only
+ * leaves a leftover OBB with the wrong length in place. [emptyExpansionDownloader] applies
+ * that skip; Modern Android must not fingerprint this method afterwards.
  */
 internal object ExpansionFileExistsFingerprint : Fingerprint(
     definingClass = "Lcom/google/android/vending/expansion/downloader/Helpers;",
