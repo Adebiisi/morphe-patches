@@ -73,6 +73,12 @@ internal object NativeEdits {
             WordEdit(0x0036D8C0, 0xE5D00004L, 0xE3A00000L),
         ),
     )
+    val EXPLOSION_SHAKE: Map<String, List<WordEdit>> = mapOf(
+        "armeabi-v7a" to listOf(
+            WordEdit(0x002F599C, 0xEB058448L, 0xE1A00000L),
+            WordEdit(0x002F6224, 0xEB058226L, 0xE1A00000L),
+        ),
+    )
     val JNI_GUARDS: Map<String, List<WordEdit>> = mapOf(
         "armeabi-v7a" to listOf(
             WordEdit(0x000F42A0, 0xE5906040L, 0xE3A06001L),
