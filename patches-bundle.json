@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2027-01-01T15:09:34",
+  "description": "## 1.0.0 (2027-01-01)\n\n### ✨ New Features\n\n* Add patches ([1c775bf](https://github.com/Adebiisi/adebisi-morphe-patches/commit/1c775bfca19e743b75a551eadf7d806c3af13654))",
+  "download_url": "https://github.com/Adebiisi/adebisi-morphe-patches/releases/download/v1.0.0/patches-1.0.0.mpp",
   "signature_download_url": "",
-  "version": "0.0.0"
+  "version": "1.0.0"
 }
