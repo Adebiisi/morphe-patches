@@ -1,3 +1,17 @@
+## [1.3.0](https://github.com/Adebiisi/adebisi-morphe-patches/compare/v1.2.0...v1.3.0) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* **CK Zombies - Stop requests to dead servers:** Drop emptied SDK hosts from the DEX string pool ([00f2e62](https://github.com/Adebiisi/adebisi-morphe-patches/commit/00f2e62e4abbd30753f4bf094653f0a90e85c6c1))
+* **CKZ Origins - Disable telemetry:** Drop emptied SDK hosts from the DEX string pool ([cfa51a6](https://github.com/Adebiisi/adebisi-morphe-patches/commit/cfa51a6622cb2f3041a71ac3e6d72a9157b1ef5b))
+
+### ✨ New Features
+
+* **Dead Crossing:** Add `Disable telemetry` patch ([5be47bc](https://github.com/Adebiisi/adebisi-morphe-patches/commit/5be47bcf9429f0a8543f1ef975f3862e22b97754))
+* **Dead Crossing:** Add `Modern Android compatibility` patch ([ce012e2](https://github.com/Adebiisi/adebisi-morphe-patches/commit/ce012e2cf56d9a4e86a6e0d14062fdd67f9b6e7f))
+* **Dead Crossing:** Add `Remove unused permissions` patch ([d09aea2](https://github.com/Adebiisi/adebisi-morphe-patches/commit/d09aea201aee622647512b6fbba05fc20cd0ff2c))
+* **Dead Crossing:** Add `Unlimited currency` patch ([b5b3dfb](https://github.com/Adebiisi/adebisi-morphe-patches/commit/b5b3dfbb44434c281713da6cd89b52fa280aa205))
+
 ## [1.3.0-dev.1](https://github.com/Adebiisi/adebisi-morphe-patches/compare/v1.2.0...v1.3.0-dev.1) (2027-01-01)
 
 ### 🐛 Bug Fixes
