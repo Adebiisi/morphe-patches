@@ -1,7 +1,7 @@
 {
-  "created_at": "2027-01-01T15:58:02",
-  "description": "## [1.2.0-dev.1](https://github.com/Adebiisi/adebisi-morphe-patches/compare/v1.1.0...v1.2.0-dev.1) (2027-01-01)\n\n### ✨ New Features\n\n* **CK Zombies:** Add `Disable explosion shake` patch ([735324e](https://github.com/Adebiisi/adebisi-morphe-patches/commit/735324ece9a12f6e9929b7f36efe2db927e14cd3))\n* **CK Zombies:** Add `Unlimited ammo` patch ([697ecc7](https://github.com/Adebiisi/adebisi-morphe-patches/commit/697ecc7f1ca4fbc293808f67e36652a85e4e301d))\n* **CKZ Origins - Unlimited ammo:** Show the HUD RELOAD alert and 0 ammo during reload ([c8a221b](https://github.com/Adebiisi/adebisi-morphe-patches/commit/c8a221b07eb695b6991b25454bd58798d14bcc39))",
-  "download_url": "https://github.com/Adebiisi/adebisi-morphe-patches/releases/download/v1.2.0-dev.1/patches-1.2.0-dev.1.mpp",
+  "created_at": "2027-01-01T16:06:19",
+  "description": "## [1.2.0](https://github.com/Adebiisi/adebisi-morphe-patches/compare/v1.1.0...v1.2.0) (2027-01-01)\n\n### ✨ New Features\n\n* **CK Zombies:** Add `Disable explosion shake` patch ([735324e](https://github.com/Adebiisi/adebisi-morphe-patches/commit/735324ece9a12f6e9929b7f36efe2db927e14cd3))\n* **CK Zombies:** Add `Unlimited ammo` patch ([697ecc7](https://github.com/Adebiisi/adebisi-morphe-patches/commit/697ecc7f1ca4fbc293808f67e36652a85e4e301d))\n* **CKZ Origins - Unlimited ammo:** Show the HUD RELOAD alert and 0 ammo during reload ([c8a221b](https://github.com/Adebiisi/adebisi-morphe-patches/commit/c8a221b07eb695b6991b25454bd58798d14bcc39))",
+  "download_url": "https://github.com/Adebiisi/adebisi-morphe-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
   "signature_download_url": "",
-  "version": "1.2.0-dev.1"
+  "version": "1.2.0"
 }
