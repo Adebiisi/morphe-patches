@@ -1,7 +1,7 @@
 {
-  "created_at": "2027-01-01T16:06:19",
-  "description": "## [1.2.0](https://github.com/Adebiisi/adebisi-morphe-patches/compare/v1.1.0...v1.2.0) (2027-01-01)\n\n### ✨ New Features\n\n* **CK Zombies:** Add `Disable explosion shake` patch ([735324e](https://github.com/Adebiisi/adebisi-morphe-patches/commit/735324ece9a12f6e9929b7f36efe2db927e14cd3))\n* **CK Zombies:** Add `Unlimited ammo` patch ([697ecc7](https://github.com/Adebiisi/adebisi-morphe-patches/commit/697ecc7f1ca4fbc293808f67e36652a85e4e301d))\n* **CKZ Origins - Unlimited ammo:** Show the HUD RELOAD alert and 0 ammo during reload ([c8a221b](https://github.com/Adebiisi/adebisi-morphe-patches/commit/c8a221b07eb695b6991b25454bd58798d14bcc39))",
-  "download_url": "https://github.com/Adebiisi/adebisi-morphe-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
+  "created_at": "2027-01-01T16:34:52",
+  "description": "## [1.3.0-dev.1](https://github.com/Adebiisi/adebisi-morphe-patches/compare/v1.2.0...v1.3.0-dev.1) (2027-01-01)\n\n### 🐛 Bug Fixes\n\n* **CK Zombies - Stop requests to dead servers:** Drop emptied SDK hosts from the DEX string pool ([00f2e62](https://github.com/Adebiisi/adebisi-morphe-patches/commit/00f2e62e4abbd30753f4bf094653f0a90e85c6c1))\n* **CKZ Origins - Disable telemetry:** Drop emptied SDK hosts from the DEX string pool ([cfa51a6](https://github.com/Adebiisi/adebisi-morphe-patches/commit/cfa51a6622cb2f3041a71ac3e6d72a9157b1ef5b))\n\n### ✨ New Features\n\n* **Dead Crossing:** Add `Disable telemetry` patch ([5be47bc](https://github.com/Adebiisi/adebisi-morphe-patches/commit/5be47bcf9429f0a8543f1ef975f3862e22b97754))\n* **Dead Crossing:** Add `Modern Android compatibility` patch ([ce012e2](https://github.com/Adebiisi/adebisi-morphe-patches/commit/ce012e2cf56d9a4e86a6e0d14062fdd67f9b6e7f))\n* **Dead Crossing:** Add `Remove unused permissions` patch ([d09aea2](https://github.com/Adebiisi/adebisi-morphe-patches/commit/d09aea201aee622647512b6fbba05fc20cd0ff2c))\n* **Dead Crossing:** Add `Unlimited currency` patch ([b5b3dfb](https://github.com/Adebiisi/adebisi-morphe-patches/commit/b5b3dfbb44434c281713da6cd89b52fa280aa205))",
+  "download_url": "https://github.com/Adebiisi/adebisi-morphe-patches/releases/download/v1.3.0-dev.1/patches-1.3.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.2.0"
+  "version": "1.3.0-dev.1"
 }
