@@ -23,6 +23,22 @@ internal object NativeEdits {
             WordEdit(0x000C4738, 0xE92D4010L, 0xE12FFF1EL),
         ),
     )
+    val UNLIMITED_AMMO: Map<String, List<WordEdit>> = mapOf(
+        "armeabi-v7a" to listOf(
+            WordEdit(0x003F6748, 0xAAFFFFDDL, 0xE1A00000L),
+            WordEdit(0x00493E04, 0xE2433001L, 0xE1A00000L),
+            WordEdit(0x00493FBC, 0xE2433001L, 0xE1A00000L),
+        ),
+    )
+    val HUD_RELOAD: Map<String, HudPlan> = mapOf(
+        "armeabi-v7a" to HudPlan(
+            cave = 0x00566E80,
+            caveBytes = "9c1190e59020d0e5000052e30200001a882090e5030052e30000001a0010a0e31eff2fe1",
+            edits = listOf(
+                WordEdit(0x003FB0E8, 0xE590119CL, 0xEB05AF64L),
+            ),
+        ),
+    )
 
     val DEAD_SERVERS: Map<String, List<WordEdit>> = mapOf(
         "armeabi-v7a" to listOf(
@@ -55,6 +71,12 @@ internal object NativeEdits {
     val HIDDEN_WEAPONS: Map<String, List<WordEdit>> = mapOf(
         "armeabi-v7a" to listOf(
             WordEdit(0x0036D8C0, 0xE5D00004L, 0xE3A00000L),
+        ),
+    )
+    val EXPLOSION_SHAKE: Map<String, List<WordEdit>> = mapOf(
+        "armeabi-v7a" to listOf(
+            WordEdit(0x002F599C, 0xEB058448L, 0xE1A00000L),
+            WordEdit(0x002F6224, 0xEB058226L, 0xE1A00000L),
         ),
     )
     val JNI_GUARDS: Map<String, List<WordEdit>> = mapOf(
