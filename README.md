@@ -27,7 +27,7 @@ Required OBB doesn't mean you need to put the OBB file manually. If you provide 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.3.0](https://github.com/Adebiisi/adebisi-morphe-patches/releases/tag/v1.3.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;22 patches total
+> **[v1.4.0-dev.1](https://github.com/Adebiisi/adebisi-morphe-patches/releases/tag/v1.4.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;22 patches total
 <details>
 <summary>📦 CK Zombies&nbsp;&nbsp;•&nbsp;&nbsp;12 patches</summary>
 <br>
@@ -48,7 +48,7 @@ Required OBB doesn't mean you need to put the OBB file manually. If you provide 
 | Render menus at 720p | Makes the menus, text and pictures full size on screens above 720p, where they are otherwise small. Menus are drawn at 720p and stretched to the screen, so they look slightly blurry. The 3D gameplay keeps the screen's own resolution and stays sharp. |  |
 | Show hidden weapons | Shows the two hidden weapons, AA-2012 and Dual MP-643, in the store. |  |
 | Smooth sound | Removes the stutter while firing, caused by the game building a new audio player for every sound. |  |
-| Stop requests to dead servers | Removes the 30 second wait on the loading screen and the daily offline message, and stops the game from contacting Tapjoy, OpenFeint and Glu's dead servers. |  |
+| Stop requests to dead servers | Removes the 30 second wait on the loading screen and the daily offline message, and stops the game from sending usage data to analytics and ad services. |  |
 | Unlimited ammo | Ammo never decreases, and reloading still works. *Off by default.* |  |
 | Unlimited currency | A fresh install starts with 999,999,999 Glu credits and 999,999,999 Cash. If you install the patched app as an update, your current balance stays as it is. *Off by default.* |  |
 
